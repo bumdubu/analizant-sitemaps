@@ -1,12 +1,14 @@
-Son qurulma: 2026-11-28T08:58:08.538Z
+Son qurulma: 2026-11-29T08:53:04.226Z
 Sayt: https://www.analizant.com
-Yoxlanan yazı: 13
+Yoxlanan yazı: 12
 Tərcümə qrupu (yazı): 2
 Tərcümə qrupu (səhifə): 0
 Sitemap-dəki URL: 6
-Ana səhifə indeksi: 13 yazı
+Ana səhifə indeksi: 12 yazı
 
 XƏBƏRDARLIQLAR:
+- family:antinatalizm-felsefe-yoxsa-diaqnoz — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
+- family:iqlim-bohrani-siyasidirmi — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
 - family:insan-tehlukesizliyi-nece-ve-niye-deyisir — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
 - family:nato-demir-zireh-muqevva — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
 - family:bolivarin-kolgesi — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
