@@ -1,12 +1,13 @@
-Son qurulma: 2026-12-06T08:58:34.533Z
+Son qurulma: 2026-12-07T09:57:03.210Z
 Sayt: https://www.analizant.com
 Yoxlanan yazı: 12
-Tərcümə qrupu (yazı): 1
+Tərcümə qrupu (yazı): 0
 Tərcümə qrupu (səhifə): 0
-Sitemap-dəki URL: 2
+Sitemap-dəki URL: 0
 Ana səhifə indeksi: 12 yazı
 
 XƏBƏRDARLIQLAR:
+- family:etimadin-qurubu-dovlete-inamsizliq — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
 - family:gettier-problemi — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
 - family:abune-iqtisadiyyati-sahiblikden-girise — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
 - family:xeritesiz-nesil — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
@@ -17,4 +18,4 @@ XƏBƏRDARLIQLAR:
 - family:nato-demir-zireh-muqevva — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
 - family:bolivarin-kolgesi — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
 - family:avropa-niye-avrasiyali-olmaq-istemir — qrupda tək versiya var (az); tərcümə hələ yayımlanmayıb?
-- family:suni-intellekti-kim-terbiye-edir — orijinal (az) versiyada tg etiketi yoxdur; x-default başqa dilə yönəldi
+- family:suni-intellekti-kim-terbiye-edir — qrupda tək versiya var (ru); tərcümə hələ yayımlanmayıb?
